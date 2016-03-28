@@ -1,7 +1,6 @@
 Planned features (near future):
 * Working platforming physics
 * Functioning enemies
-* A variety of tiles
 * Working collectibles
 * Working music system
 * Working sound effect system
@@ -21,3 +20,6 @@ Possible features:
 * Slopes
 * Options (graphical/audio, button mapping, etc)
 * An actual story
+
+Completed features (since starting this list):
+* A variety of tiles
