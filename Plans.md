@@ -1,7 +1,4 @@
 Planned features (near future):
-* Working platforming physics
-* Functioning enemies
-* Working collectibles
 * Working sound effect system
 * An optimized C++/Lua interaction system
 * As many features as possible put into Lua scripts
@@ -23,3 +20,6 @@ Completed features (since starting this list):
 * A variety of tiles
 * Working music system
 * Proper backgrounds
+* Working platforming physics
+* Functioning enemies
+* Working collectibles
