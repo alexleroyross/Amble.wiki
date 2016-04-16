@@ -1,11 +1,11 @@
 Planned features (near future):
 * Title screen
+* Working menus
 * A fully-functional level editor
 * An optimized C++/Lua interaction system
 
 Planned features (later):
 * Proper level starts/ends
-* Working menus
 * Some sort of level select
 
 Possible features:
