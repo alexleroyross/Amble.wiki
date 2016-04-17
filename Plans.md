@@ -1,6 +1,5 @@
 Planned features (near future):
 * Title screen
-* Working menus
 * A fully-functional level editor
 * An optimized C++/Lua interaction system
 
@@ -21,3 +20,4 @@ Completed features (since starting this list):
 * Functioning enemies
 * Working collectibles
 * Working sound effect system
+* Working menus
