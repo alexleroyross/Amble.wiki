@@ -1,1 +1,1 @@
-Welcome to the Platformer-Project wiki!
+All that's really here right now is a [Plans page](https://github.com/Frozelar/Platformer-Project/wiki/Plans).  I may add more later.  Or not
