@@ -1,5 +1,4 @@
 Planned features (near future):
-* Options (graphical/audio, button mapping, etc)
 * A fully-functional level editor
 * An optimized C++/Lua interaction system
 
@@ -9,6 +8,7 @@ Planned features (later):
 * Seriously work on adding varieties of enemies, tiles, collectibles, etc.
 * Seriously design actual levels
 * Design bosses
+* Improve menus
 
 Possible features:
 * Slopes
@@ -26,3 +26,4 @@ Completed features (since starting this list):
 * Working collectibles
 * Working sound effect system
 * Working menus
+* Options (graphical/audio, button mapping, etc)
