@@ -1,4 +1,5 @@
 Planned features (near future):
+* Give the project a name and add it to the title screen
 * A fully-functional level editor
 * An optimized C++/Lua interaction system
 
