@@ -1,19 +1,19 @@
 Planned features (near future):
-* A fully-functional level editor
+* Tweak mechanics to be more like I am envisioning them to function in the finished game
 * Seriously work on adding varieties of enemies, tiles, collectibles, etc.
 
 Planned features (later):
-* Proper level starts/ends
-* Some sort of level select
+* Enhance level editor (undo/redo, highlight things, move things, etc.)
 * Seriously design actual levels
+* Make some sort of progression to go from level to level
 * Design bosses
-* Improve menus
 
 Possible features:
 * Slopes
 * Moving platforms
 * An actual story
 * Cutscenes
+* Make the menus look a little better
 
 Completed features (since starting this list):
 * Title screen
@@ -27,3 +27,4 @@ Completed features (since starting this list):
 * Working menus
 * Options (graphical/audio, button mapping, etc)
 * Give the project a name and add it to the title screen
+* A fully-functional level editor
