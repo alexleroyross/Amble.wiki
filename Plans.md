@@ -1,6 +1,8 @@
 Planned features (near future):
 * Tweak mechanics to be more like I am envisioning them to function in the finished game
 * Seriously work on adding varieties of enemies, tiles, collectibles, etc.
+* Get the particle engine working
+* Implement projectiles
 
 Planned features (later):
 * Enhance level editor (undo/redo, highlight things, move things, etc.)
