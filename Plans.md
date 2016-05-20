@@ -3,6 +3,8 @@ Planned features (near future):
 * Seriously work on adding varieties of enemies, tiles, collectibles, etc.
 * Get the particle engine working
 * Implement projectiles
+* Display score, health, and any other relevant information on-screen
+* Run through all the code and clean it up
 
 Planned features (later):
 * Enhance level editor (undo/redo, highlight things, move things, etc.)
