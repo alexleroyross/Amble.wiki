@@ -1,7 +1,6 @@
 Planned features (near future):
 * Tweak mechanics to be more like I am envisioning them to function in the finished game
 * Seriously work on adding varieties of enemies, tiles, collectibles, etc.
-* Get the particle engine working
 * Implement projectiles
 * Display score, health, and any other relevant information on-screen
 * Run through all the code and clean it up
@@ -32,3 +31,4 @@ Completed features (since starting this list):
 * Options (graphical/audio, button mapping, etc)
 * Give the project a name and add it to the title screen
 * A fully-functional level editor
+* Get the particle engine working
