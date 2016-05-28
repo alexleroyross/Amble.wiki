@@ -5,6 +5,7 @@ Planned features (near future):
 * Make particles (as well as anything else that could benefit from it) use polar coordinates instead of rectangular
 
 Planned features (later):
+* Store all necessary data in config.cfg (player health, upgrades, etc.)
 * Enhance level editor (undo/redo, highlight things, move things, etc.)
 * Seriously design actual levels
 * Make some sort of progression to go from level to level
