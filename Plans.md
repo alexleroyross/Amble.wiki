@@ -2,7 +2,6 @@ Planned features (near future):
 * Tweak mechanics to be more like I am envisioning them to function in the finished game
 * Seriously work on adding varieties of enemies, tiles, collectibles, etc.
 * Implement projectiles
-* Make particles (as well as anything else that could benefit from it) use polar coordinates instead of rectangular
 
 Planned features (later):
 * Store all necessary data in config.cfg (player health, upgrades, etc.)
