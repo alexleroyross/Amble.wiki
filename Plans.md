@@ -1,7 +1,9 @@
 Planned features (near future):
 * Tweak mechanics to be more like I am envisioning them to function in the finished game
-* Seriously work on adding varieties of enemies, tiles, collectibles, etc.
-* Implement projectiles
+     * Allow player to shoot projectiles
+     * Allow player to jump on enemies
+     * ?????
+* Seriously work on adding varieties of enemies, tiles, collectibles, projectiles, etc.
 
 Planned features (later):
 * Store all necessary data in config.cfg (player health, upgrades, etc.)
@@ -16,6 +18,7 @@ Possible features:
 * An actual story
 * Cutscenes
 * Make the menus look a little better
+* Allow the player to wall-jump
 
 Completed features (since starting this list):
 * Title screen
@@ -32,3 +35,4 @@ Completed features (since starting this list):
 * A fully-functional level editor
 * Get the particle engine working
 * Display score, health, and any other relevant information on-screen
+* Implement projectiles
