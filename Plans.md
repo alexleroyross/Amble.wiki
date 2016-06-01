@@ -1,7 +1,6 @@
 Planned features (near future):
 * Tweak mechanics to be more like I am envisioning them to function in the finished game
      * Allow player to shoot projectiles
-     * Allow player to jump on enemies
      * ?????
 * Seriously work on adding varieties of enemies, tiles, collectibles, projectiles, etc.
 
