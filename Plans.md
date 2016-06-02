@@ -12,6 +12,8 @@ Planned features (later):
 
 Possible features:
 * Enhance level editor (undo/redo, highlight things, move things, etc.)
+* Implement different kinds of bullets
+* Add a store/money system
 * Slopes
 * Moving platforms
 * An actual story
