@@ -6,12 +6,12 @@ Planned features (near future):
 
 Planned features (later):
 * Store all necessary data in config.cfg (player health, upgrades, etc.)
-* Enhance level editor (undo/redo, highlight things, move things, etc.)
 * Seriously design actual levels
 * Make some sort of progression to go from level to level
 * Design bosses
 
 Possible features:
+* Enhance level editor (undo/redo, highlight things, move things, etc.)
 * Slopes
 * Moving platforms
 * An actual story
