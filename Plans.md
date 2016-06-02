@@ -1,16 +1,15 @@
 Planned features (near future):
-* Tweak mechanics to be more like I am envisioning them to function in the finished game
-     * Allow player to shoot projectiles
-     * ?????
+* Fix all the little tiny details that I left behind earlier
 * Seriously work on adding varieties of enemies, tiles, collectibles, projectiles, etc.
-
-Planned features (later):
-* Store all necessary data in config.cfg (player health, upgrades, etc.)
 * Seriously design actual levels
 * Make some sort of progression to go from level to level
+
+Planned features (later):
 * Design bosses
 
 Possible features:
+* Store all necessary data in config.cfg (player health, upgrades, etc.)
+* Make a save/load system
 * Enhance level editor (undo/redo, highlight things, move things, etc.)
 * Implement different kinds of bullets
 * Add a store/money system
@@ -37,3 +36,4 @@ Completed features (since starting this list):
 * Get the particle engine working
 * Display score, health, and any other relevant information on-screen
 * Implement projectiles
+* Tweak mechanics to be more like I am envisioning them to function in the finished game
